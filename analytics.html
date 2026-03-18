@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analytics</title>
+    <link rel="stylesheet" href="analytics.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+    <h2>Analytics</h2>
+    <a href="dashboard.html" class="back-btn">⬅ Back</a>
+</header>
+
+<section class="container">
+
+    <h1>Career Analytics</h1>
+    <p>Track your progress and performance over time</p>
+    <div class="analytics-cards">
+
+        <div class="card">
+            <h3>Tasks Completed</h3>
+            <p id="tasksCompleted">0</p>
+        </div>
+        <div class="card">
+            <h3>Overall Progress</h3>
+            <p id="overallProgress">0%</p>
+        </div>
+        <div class="card">
+            <h3>Active Goal</h3>
+            <p id="activeGoal">-</p>
+        </div>
+
+    </div>
+
+    <h2>Task Completion Chart</h2>
+    <canvas id="progressChart" width="400" height="200"></canvas>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="analytics.js"></script>
+
+</body>
+</html>

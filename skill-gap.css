@@ -1,0 +1,85 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:white;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background: rgba(0,0,0,0.7);
+}
+.back-btn{
+    text-decoration:none;
+    background:#ffd700;
+    padding:8px 12px;
+    border-radius:6px;
+    color:black;
+}
+.container{
+    text-align:center;
+    padding:40px;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+.analysis-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+.analysis-box div{
+    background: rgba(255,255,255,0.2);
+    padding:20px;
+    border-radius:12px;
+    width:250px;
+    backdrop-filter: blur(10px);
+}
+ul{
+    text-align:left;
+    padding-left:20px;
+}
+.missing{
+    color:yellow;
+    font-weight:bold;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .container {
+        padding: 15px;
+    }
+    h1, h2 {
+        font-size: 20px;
+    }
+    button, .download-btn {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        padding: 25px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+    .container {
+        max-width: 900px;
+        margin: auto;
+    }
+}
+@media (min-width: 1201px) {
+    .container {
+        max-width: 1200px;
+        margin: auto;
+    }
+}

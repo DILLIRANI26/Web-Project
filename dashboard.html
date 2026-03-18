@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Roadmap Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<header>
+
+    <h2 class="logo">Career Assistant</h2>
+    <nav>
+
+        <div class="dropdown">
+            <button>Learning Hub ▼</button>
+            <div class="dropdown-content">
+                <a href="roadmap.html">Roadmap</a>
+                <a href="skills.html">Skills</a>
+                <a href="skill-gap.html">Skill Gap</a>
+                <a href="progress.html">Progress</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="goals.html">Goals</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button> Tools▼</button>
+            <div class="dropdown-content">
+                <a href="resources.html">Resources</a>
+                <a href="task-plan.html">Task/Planner</a>
+                <a href="analytics.html">Analytics</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button>Account ▼</button>
+            <div class="dropdown-content">
+                <a href="profile.html">Profile</a>
+                <a href="CareerAssitant/resume.html">Resume Guide</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <button>Admin ▼</button>
+               <div class="dropdown-content">
+               <a href="admin-login.html">Admin Login</a>
+            </div>
+        </div>
+
+    </nav>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+
+</header>
+
+<section class="container">
+
+    <h1 id="welcomeText">Welcome</h1>
+    <h2>Your personalized career planning dashboard</h2>
+
+    <div class="cards">
+
+    <div class="card">
+        <h3>Overall Progress</h3>
+        <p id="overallProgress">0%</p>
+    </div>
+    
+    <div class="card">
+        <h3>Active Goal</h3>
+        <p id="activeGoal">-</p>
+    </div>
+
+    <div class="card">
+        <h3>Completed Tasks</h3>
+        <p id="completedTasks">0 Tasks</p>
+    </div>
+
+    <div class="card">
+        <h3>Achievements</h3>
+        <p id="badges">0 Badges</p>
+    </div>
+
+</div>
+
+</section>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

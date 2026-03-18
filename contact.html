@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact / Feedback</title>
+    <link rel="stylesheet" href="contact.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+    <h2>Feedback</h2>
+    <a href="dashboard.html" class="back-btn">⬅ Back</a>
+</header>
+
+<section class="container">
+
+    <h1>Send Us Your Feedback</h1>
+    <p>We would love to hear from you!</p>
+
+    <form id="contactForm">
+
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="Subject" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+
+        <button type="submit">Send Feedback</button>
+    </form>
+
+    <p id="thankyouMsg" style="display:none; margin-top:15px; color:#00ffcc; font-weight:bold;">Thank you for your feedback!</p>
+
+</section>
+
+<script src="contact.js"></script>
+</body>
+</html>

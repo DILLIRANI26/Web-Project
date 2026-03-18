@@ -1,0 +1,129 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#43cea2,#185a9d);
+    color:white;
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background: rgba(0,0,0,0.7);
+}
+.back-btn{
+  text-decoration:none;
+  background:#ffd700;
+  padding:8px 12px;
+  border-radius:6px;
+  color:black;
+  font-weight:bold;
+}
+.container{
+  padding:30px;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+.goal-form{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:30px;
+}
+.goal-form input,
+.goal-form select{
+  padding:10px;
+  border:none;
+  border-radius:6px;
+}
+.goal-form button{
+  padding:10px 18px;
+  background:#ffd700;
+  border:none;
+  border-radius:6px;
+  font-weight:bold;
+  cursor:pointer;
+}
+.goal-card{
+  background: rgba(255,255,255,0.1);
+  padding:20px;
+  border-radius:10px;
+  margin-bottom:15px;
+  backdrop-filter: blur(6px);
+}
+.goal-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.goal-type{
+  font-size:12px;
+  background:#ffd700;
+  color:black;
+  padding:3px 8px;
+  border-radius:4px;
+}
+.goal-date{
+  font-size:13px;
+  opacity:0.8;
+  margin-top:5px;
+}
+.goal-actions{
+  margin-top:10px;
+}
+.goal-actions button{
+  padding:6px 10px;
+  margin-right:8px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+.complete{
+  background:#28a745;
+  color:white;
+}
+.delete{
+  background:#dc3545;
+  color:white;
+}
+.done{
+  text-decoration:line-through;
+  opacity:0.6;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .container {
+        padding: 15px;
+    }
+    h1, h2 {
+        font-size: 20px;
+    }
+    button, .download-btn {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        padding: 25px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+    .container {
+        max-width: 900px;
+        margin: auto;
+    }
+}
+@media (min-width: 1201px) {
+    .container {
+        max-width: 1200px;
+        margin: auto;
+    }
+}

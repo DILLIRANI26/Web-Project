@@ -1,0 +1,118 @@
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(to right, #434343, #000000);
+}
+.form-box{
+    position:relative;
+    z-index:1;
+    background: rgba(255,255,255,0.08);
+    padding:45px;
+    border-radius:20px;
+    backdrop-filter: blur(25px);
+    text-align:center;
+    color:white;
+    width:330px;
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 0 40px rgba(0,0,0,0.6);
+}
+input{
+    width:100%;
+    padding:14px;
+    margin:12px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    background: rgba(255,255,255,0.15);
+    color:white;
+    font-size:15px;
+     box-sizing: border-box; 
+}
+input::placeholder{
+    color:#ddd;
+}
+button{
+    width:100%;
+    padding:14px;
+    background: linear-gradient(45deg,#00c6ff,#0072ff);
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+    box-sizing: border-box;
+     margin-top: 15px;
+}
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px rgba(0,114,255,0.7);
+}
+.input-box{
+    position:relative;
+    width:100%;
+}
+.eye-icon{
+    position:absolute;
+    right:12px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#ccc;
+    cursor:pointer;
+}
+.eye-icon:hover{
+    color:#00c6ff;
+}
+a{
+    color:#ff00cc;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+a:hover{
+    color:#00f2fe;
+    text-shadow:0 0 10px #00f2fe,
+                0 0 20px #00f2fe,
+                0 0 30px #00f2fe;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .container {
+        padding: 15px;
+    }
+    h1, h2 {
+        font-size: 20px;
+    }
+    button, .download-btn {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        padding: 25px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+    .container {
+        max-width: 900px;
+        margin: auto;
+    }
+}
+@media (min-width: 1201px) {
+    .container {
+        max-width: 1200px;
+        margin: auto;
+    }
+}

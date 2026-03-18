@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+    <link rel="stylesheet" href="profile.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<header>
+    <h2>User Profile</h2>
+    <a href="dashboard.html" class="back-btn">⬅ Back to Dashboard</a>
+</header>
+
+<section class="container">
+
+    <h1>Your Profile</h1>
+
+    <div class="profile-card">
+
+        <label>Name</label>
+        <input type="text" id="name">
+
+        <label>Email</label>
+        <input type="email" id="email">
+
+        <label>Career Interest</label>
+        <select id="career">
+            <option value="">Select Career</option>
+            <option>Software Development</option>
+            <option>Data Science</option>
+            <option>Cybersecurity</option>
+            <option>UI/UX Design</option>
+            <option>Digital Marketing</option>
+        </select>
+
+        <label>Current Skill Level</label>
+        <select id="level">
+            <option value="">Select Level</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+        </select>
+    <div class="btn-group">
+        <button onclick="saveProfile()" id="saveBtn">Save</button>
+    </div>
+
+    </div>
+
+</section>
+
+<script src="profile.js"></script>
+
+</body>
+</html>

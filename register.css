@@ -1,0 +1,147 @@
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(to right, #434343, #000000);
+}
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+body::before,
+body::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    filter: blur(120px);
+    z-index:0;
+}
+body::before{
+    background:#00f2fe;
+    top:-80px;
+    left:-80px;
+}
+body::after{
+    background:#ff00cc;
+    bottom:-80px;
+    right:-80px;
+}
+.form-box{
+    position:relative;
+    z-index:1;
+    background: rgba(255,255,255,0.08);
+    padding:45px;
+    border-radius:20px;
+    backdrop-filter: blur(25px);
+    text-align:center;
+    color:white;
+    width:330px;
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 0 40px rgba(0,0,0,0.6);
+}
+.form-box input {
+    width: 100%;
+    padding: 14px;      
+    margin: 12px 0;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+input::placeholder{
+    color:#eee;
+}
+.form-box button {
+    width: 100%;
+    padding: 14px;   
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    font-size: 16px;
+    background: linear-gradient(45deg,#ff512f,#dd2476);
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+button:hover{
+    transform: scale(1.05);
+    box-shadow:0 0 15px rgba(255,0,100,0.7);
+}
+a{
+    color:#00f2fe;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+a:hover{
+    color:#ff00cc;
+    text-shadow:0 0 10px #ff00cc,
+                0 0 20px #ff00cc,
+                0 0 30px #ff00cc;
+}
+.input-box.password-box {
+    width: 100%;
+    margin-bottom: 20px;
+    position: relative;
+}
+.eye-icon {
+    position: absolute; 
+    right: 12px; 
+    top:50%;
+    transform: translateY(-50%); 
+    font-size: 18px; 
+    color: gray; 
+    cursor: pointer;
+}
+.input-box input {
+   padding-right: 10px; 
+}
+.eye-icon:hover {
+    color: #0B2D72; 
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .container {
+        padding: 15px;
+    }
+    h1, h2 {
+        font-size: 20px;
+    }
+    button, .download-btn {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        padding: 25px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}
+@media (min-width: 901px) and (max-width: 1200px) {
+    .container {
+        max-width: 900px;
+        margin: auto;
+    }
+}
+@media (min-width: 1201px) {
+    .container {
+        max-width: 1200px;
+        margin: auto;
+    }
+}
